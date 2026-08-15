@@ -1,0 +1,52 @@
+@use "./global";
+
+/* Button Styling */
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background-image: linear-gradient(
+    90deg,
+    var(--secondary-1-wiyak),
+    var(--main-color) 25%,
+    var(--secondary-3-wiyak) 50%,
+    var(--secondary-4-wiyak) 75%,
+    var(--secondary-5-wiyak)
+  );
+  color: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  font-weight: bold;
+  text-transform: capitalize;
+  overflow: hidden;
+  transition: color 0.4s ease;
+  cursor: pointer;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      var(--secondary-5-wiyak),
+      var(--secondary-4-wiyak) 25%,
+      var(--secondary-3-wiyak) 50%,
+      var(--main-color) 75%,
+      var(--secondary-1-wiyak)
+    ); /* reversed colors */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 0;
+  }
+  &:hover::before {
+    opacity: 1;
+  }
+  span {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

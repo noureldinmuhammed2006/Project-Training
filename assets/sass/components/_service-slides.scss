@@ -1,0 +1,187 @@
+
+
+$main-color: var(--main-color);
+$secondary-1: var(--secondary-1-wiyak);
+$secondary-4: var(--secondary-4-wiyak);
+$transition-duration: var(--transition-duration);
+
+.wrapper {
+  width: 100%;
+  position: relative;
+
+  .carousel {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% / 3) - 18px);
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      scroll-snap-align: start;
+      display: none;
+    }
+
+    &.no-transition {
+      scroll-behavior: auto;
+    }
+
+    &.dragging {
+      scroll-snap-type: none;
+      scroll-behavior: auto;
+    }
+
+    .card {
+      scroll-snap-align: start;
+      min-height: 550px;
+      display: block;
+      background-color: white;
+      padding: 24px;
+      border-radius: 18px;
+      transition: all $transition-duration;
+
+      &:hover {
+        background-color: $secondary-1;
+        .badge,
+        .card-title,
+        > a {
+          color: white;
+        }
+
+        .img-wrapper a {
+          background-color: $secondary-4;
+        }
+
+        > a i {
+          transform: translateX(-25%);
+        }
+      }
+
+      &.dragging {
+        cursor: grab;
+        user-select: none;
+      }
+
+      .img-wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 40px 0;
+        align-items: center;
+        margin-bottom: 20px;
+        border-bottom: 1px solid $main-color;
+
+        a {
+          width: 60px;
+          height: 60px;
+          background-color: $main-color;
+          border-radius: 50px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          transition: all 0.5s;
+
+          img {
+            width: 34px;
+            transform: translate(0%, -10%);
+          }
+        }
+      }
+
+      .badge {
+        margin-bottom: 20px;
+        text-align: center;
+        font-size: 1.5rem;
+      }
+
+      .card-title {
+        font-size: 0.9rem;
+        text-align: center;
+        line-height: 1.5;
+        color: #777;
+        margin-bottom: 20px;
+      }
+
+      > a {
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: $secondary-1;
+        text-transform: capitalize;
+        margin-left: 20px;
+
+        i {
+          margin-top: 3px;
+          transform: translateX(-100%);
+          transition: $transition-duration ease;
+        }
+      }
+    }
+  }
+
+  > i {
+    position: absolute;
+    top: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #cfcfcf;
+    transform: translateY(-50%);
+
+    &:first-child {
+      left: -25px;
+    }
+
+    &:last-child {
+      right: -25px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .wrapper .carousel {
+    grid-auto-columns: calc((100% / 2) - 9px);
+  }
+}
+
+@media (max-width: 600px) {
+  .wrapper .carousel {
+    grid-auto-columns: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel .card .img-wrapper a {
+    width: 60px;
+    height: 60px;
+
+    img {
+      width: 30px;
+    }
+  }
+  .carousel .card .badge {
+    font-size: 1.25rem;
+  }
+  .carousel .card .card-title {
+    font-size: 1rem;
+  }
+  .wrapper > i {
+    width: 30px;
+    height: 30px;
+
+    &:first-child {
+      left: -15px;
+    }
+
+    &:last-child {
+      right: -15px;
+    }
+  }
+}

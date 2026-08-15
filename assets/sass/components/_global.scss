@@ -1,0 +1,125 @@
+/* Variables */
+:root {
+  --main-color: #3668ff;
+  --secondary-1-wiyak: #19358f;
+  --secondary-2-wiyak: #7346ff;
+  --secondary-3-wiyak: #b973f9;
+  --secondary-4-wiyak: #9832af;
+  --secondary-5-wiyak: #ff3680;
+  --section-background: #f2f8f8;
+  --transition-duration: 0.3s;
+  --section-gap--100: 100px;
+  --english-subheading-wiyak: "Gotham Rounded", sans-serif;
+  --border-rad-25: 25px;
+  --padding-inline-20: 20px;
+}
+
+/* Start Global Rules */
+
+body {
+  position: relative;
+  /* font-family: "Cairo", sans-serif; */
+  background-color: var(--section-background);
+}
+
+
+/* Components */
+.scroll-top {
+  position: fixed;
+  right: 20px;
+  bottom: -60px; // Hidden initially
+  width: 40px;
+  height: 40px;
+  background-color: #9832af;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: bottom 0.4s ease-in-out, opacity 0.4s;
+  opacity: 0;
+
+  img {
+    max-width: 15px;
+  }
+
+  &.show {
+    bottom: 20px; // Moves up into view
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .scroll-top {
+    display: none;
+  }
+}
+
+/* Headings */
+.section-heading {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: center;
+  text-transform: capitalize;
+  margin-bottom: 30px;
+}
+
+.main-heading {
+  color: #31414f;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+
+  span {
+    color: var(--main-color) !important;
+  }
+
+  @media (max-width: 1024px) {
+    font-size: 2.5rem;
+  }
+
+  @media (max-width: 992px) {
+    font-size: 2.25rem;
+  }
+
+  @media (max-width: 769px) {
+    font-size: 2rem;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+}
+
+/* Paragraph */
+.section-paragraph {
+  line-height: 1.5;
+  font-size: 1.25rem;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #31414f;
+
+  @media (max-width: 769px) {
+    font-size: 1rem;
+  }
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dropdown.show {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}

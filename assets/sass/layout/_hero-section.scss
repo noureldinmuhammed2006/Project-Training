@@ -1,0 +1,127 @@
+// Import the Global Rules And Some Components
+@use "../components/global";
+
+/* Hero Section */
+.hero-section {
+  padding-block: var(--section-gap--100);
+  padding-inline: var(--padding-inline-20);
+
+  /* Main container using grid layout */
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 40px;
+
+    @media (max-width: 576px) {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Information section inside hero */
+    .info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      @media (max-width: 992px) {
+          align-items: center;
+        }
+      /* Heading styles */
+      h3 {
+        font-size: 3.5rem;
+        font-weight: bold;
+        text-transform: uppercase;
+
+        @media (max-width: 992px) {
+          font-size: 3rem;
+          align-items: center;
+        }
+
+        @media (max-width: 576px) {
+          font-size: 1.75rem;
+        }
+      }
+
+      /* Paragraph styles */
+      p {
+        font-size: 1.3rem;
+        line-height: 1.5;
+        margin-block: 30px;
+        color: #777;
+
+        @media (max-width: 992px) {
+          font-size: 1.1rem;
+          text-align: center;
+        }
+
+        @media (max-width: 576px) {
+          font-size: 0.8rem;
+        }
+      }
+
+      /* WhatsApp button styles */
+      .wp-btn {
+        // display: block;
+        @media (max-width: 992px) {
+          display: none;
+        }
+
+        img {
+          min-width: 35px;
+          max-width: 35px;
+          margin-left: 20px;
+        }
+      }
+
+      /* Download button for smaller screens */
+      .download {
+        display: none;
+        @media (max-width: 992px) {
+          display: block;
+        }
+      }
+    }
+
+    /* Badge Section */
+    .badge {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      /* Mobile icon inside badge */
+      .mob-icon {
+        max-width: 450px;
+
+        @media (max-width: 576px) {
+          max-width: 275px !important;
+        }
+      }
+
+      /* Absolute positioned badge */
+      .abs-badge {
+        max-width: 250px;
+        position: absolute;
+        bottom: 90px;
+        left: -30px;
+        box-shadow: 0 30px 50px 5px #0003;
+        border-radius: 20px;
+
+        @media (max-width: 992px) {
+          bottom: 100px;
+          left: 60px;
+        }
+        @media (max-width: 769px) {
+          bottom: 100px;
+          left: 40px;
+        }
+
+        @media (max-width: 576px) {
+          max-width: 140px;
+          bottom: 55px;
+          left: 15px;
+        }
+      }
+    }
+  }
+}

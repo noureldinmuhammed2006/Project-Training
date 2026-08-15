@@ -1,0 +1,137 @@
+@use "../components/global";
+$blog-padding-block: var(--section-gap--100);
+$blog-padding-inline: var(--padding-inline-20);
+$border-radius: var(--border-radius--24);
+$transition-duration: var(--transition-duration);
+$main-bg: white;
+$secondary-color: var(--secondary-3-wiyak);
+
+.blog {
+  padding-block: $blog-padding-block;
+  padding-inline: $blog-padding-inline;
+  background-color: $main-bg;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .section-paragraph {
+      border: none;
+      text-align: center;
+      width: 62.5%;
+
+      @media (max-width: 992px) {
+        width: 100%;
+      }
+    }
+
+    .blog-contianer {
+      width: 100%;
+      display: grid;
+      grid-template-rows: auto;
+      grid-template-columns: 5fr 8fr;
+      gap: 24px;
+      align-items: center;
+
+      @media (max-width: 992px) {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+  .blog {
+    display: flex;
+    flex-direction: column;
+    border-radius: $border-radius;
+    background-color: #fff;
+    padding: 24px;
+    box-shadow: 0 10px 50px #a0b2c233;
+
+    &.blog-1 {
+      flex-direction: column;
+    }
+    &.blog-2 {
+      flex-direction: row;
+
+      @media (max-width: 992px) {
+        flex-direction: column;
+        height: fit-content;
+      }
+    }
+    &:hover a:last-child {
+      color: $secondary-color;
+    }
+
+    &:hover a:last-child i {
+      color: $secondary-color;
+      transform: translate(50%, 10%);
+    }
+
+    .img-wrapper {
+      max-width: 100%;
+      background-color: #7346ff;
+
+      img {
+        max-width: 100%;
+        margin-bottom: 10px;
+      }
+    }
+
+    &.blog-1 .img-wrapper {
+      margin-bottom: 20px;
+    }
+
+    &.blog-2 {
+      .img-wrapper {
+        max-width: 40%;
+        margin-right: 30px;
+
+        @media (max-width: 992px) {
+          margin-bottom: 30px;
+          margin-right: 0;
+          max-width: 100%;
+        }
+      }
+    }
+
+    .date {
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #31414f;
+    }
+
+    .head {
+      display: block;
+      font-size: 1rem;
+      font-weight: bold;
+      line-height: 1.4;
+      margin-bottom: 20px;
+      color: black;
+      transition: all $transition-duration;
+
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    a:last-child {
+      font-weight: bold;
+      color: black;
+      transition: all 0.5s;
+
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+
+    a i {
+      transform: translate(10%, 10%);
+      transition: all $transition-duration;
+    }
+  }
+}

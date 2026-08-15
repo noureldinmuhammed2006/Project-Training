@@ -1,0 +1,136 @@
+@use "../components/global";
+/* Counter Section */
+.count {
+  padding-block: var(--section-gap--100);
+  padding-inline: var(--padding-inline-20);
+  background-color: white;
+
+  /* Container for count section */
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  /* Image container with background and styling */
+  .image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--secondary-4-wiyak);
+    border-radius: 15px;
+    margin-right: 70px;
+    width: fit-content;
+    height: fit-content;
+
+    img {
+      max-width: 510px;
+      border-radius: inherit;
+      transform: translate(7.5%, 7.5%);
+
+      @media (max-width: 1024px) {
+        width: 380px;
+      }
+      @media (max-width: 992px) {
+        width: 300px;
+      }
+      @media (max-width: 768px) {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      margin: 0 0 50px 0;
+    }
+  }
+
+  /* Information section for the counter */
+  .info-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* Paragraph styling */
+    > p {
+      line-height: 1.5;
+      font-size: 1.25rem;
+      padding-bottom: 30px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid #31414f;
+
+      @media (max-width: 992px) {
+        font-size: 1rem;
+      }
+      @media (max-width: 768px) {
+        text-align: center;
+        font-size: 0.75rem;
+      }
+    }
+
+    /* Heading styles */
+    h2 {
+      @media (max-width: 992px) {
+        font-size: 1.5rem;
+      }
+      @media (max-width: 768px) {
+        text-align: center;
+      }
+    }
+
+    /* Number statistics section */
+    .numbers {
+      display: flex;
+      width: 100%;
+      padding-inline: 30px;
+      align-items: center;
+      justify-content: space-between;
+
+      @media (max-width: 992px) {
+        padding: 0;
+      }
+
+      /* Large number styling */
+      span {
+        font-size: 3rem;
+        font-weight: bolder;
+
+        @media (max-width: 992px) {
+          font-size: 2rem;
+        }
+        @media (max-width: 576px) {
+          font-size: 1.75rem;
+        }
+      }
+
+      /* Description text styling */
+      p {
+        font-size: 1.4rem;
+        color: #31414f;
+        font-weight: bold;
+        
+        @media (max-width: 992px) {
+          font-size: 1rem;
+        }
+        @media (max-width: 576px) {
+          font-size: 0.75rem;
+        }
+      }
+
+      /* Styling for success ride count */
+      .success-ride span {
+        color: #54de62;
+      }
+
+      /* Styling for client count */
+      .clients-count span {
+        color: #8269ff;
+      }
+    }
+  }
+}

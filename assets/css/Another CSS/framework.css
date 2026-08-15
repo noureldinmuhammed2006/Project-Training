@@ -1,0 +1,341 @@
+:root {
+  font-size: 16px;
+}
+/* Start Margin */
+.m-1 {
+  margin: 10px;
+}
+.m-2 {
+  margin: 20px;
+}
+.m-3 {
+  margin: 30px;
+}
+.m-4 {
+  margin: 35px;
+}
+.m-5 {
+  margin: 40px;
+}
+.m-in-1 {
+  margin-inline: 10px;
+}
+.m-in-2 {
+  margin-inline: 20px;
+}
+.m-in-3 {
+  margin-inline: 30px;
+}
+.m-in-4 {
+  margin-inline: 35px;
+}
+.m-in-5 {
+  margin-inline: 40px;
+}
+.m-bl-1 {
+  margin-block: 10px;
+}
+.m-bl-2 {
+  margin-block: 20px;
+}
+.m-bl-3 {
+  margin-block: 30px;
+}
+.m-bl-4 {
+  margin-block: 35px;
+}
+.m-bl-5 {
+  margin-block: 40px;
+}
+.m-t-1 {
+  margin-top: 10px;
+}
+.m-t-2 {
+  margin-top: 20px;
+}
+.m-t-3 {
+  margin-top: 30px;
+}
+.m-t-4 {
+  margin-top: 35px;
+}
+.m-t-5 {
+  margin-top: 40px;
+}
+.m-b-1 {
+  margin-bottom: 10px;
+}
+.m-b-2 {
+  margin-bottom: 20px;
+}
+.m-b-3 {
+  margin-bottom: 30px;
+}
+.m-b-4 {
+  margin-bottom: 35px;
+}
+.m-b-5 {
+  margin-bottom: 40px;
+}
+.m-r-1 {
+  margin-right: 10px;
+}
+.m-r-2 {
+  margin-right: 20px;
+}
+.m-r-3 {
+  margin-right: 30px;
+}
+.m-r-4 {
+  margin-right: 35px;
+}
+.m-r-5 {
+  margin-right: 40px;
+}
+.m-l-1 {
+  margin-left: 10px;
+}
+.m-l-2 {
+  margin-left: 20px;
+}
+.m-l-3 {
+  margin-left: 30px;
+}
+.m-l-4 {
+  margin-left: 35px;
+}
+.m-l-5 {
+  margin-left: 40px;
+}
+
+/* End Margin */
+
+/* Start Padding */
+.p-1 {
+  padding: 10px;
+}
+.p-2 {
+  padding: 20px;
+}
+.p-3 {
+  padding: 30px;
+}
+.p-4 {
+  padding: 35px;
+}
+.p-5 {
+  padding: 40px;
+}
+.pin-1 {
+  padding-inline: 10px;
+}
+.pin-2 {
+  padding-inline: 20px;
+}
+.pin-3 {
+  padding-inline: 30px;
+}
+.pin-4 {
+  padding-inline: 35px;
+}
+.pin-5 {
+  padding-inline: 40px;
+}
+.pbl-1 {
+  padding-block: 10px;
+}
+.pbl-2 {
+  padding-block: 20px;
+}
+.pbl-3 {
+  padding-block: 30px;
+}
+.pbl-4 {
+  padding-block: 35px;
+}
+.pbl-5 {
+  padding-block: 40px;
+}
+.pt-1 {
+  padding-top: 10px;
+}
+.pt-2 {
+  padding-top: 20px;
+}
+.pt-3 {
+  padding-top: 30px;
+}
+.pt-4 {
+  padding-top: 35px;
+}
+.pt-5 {
+  padding-top: 40px;
+}
+.pb-1 {
+  padding-bottom: 10px;
+}
+.pb-2 {
+  padding-bottom: 20px;
+}
+.pb-3 {
+  padding-bottom: 30px;
+}
+.pb-4 {
+  padding-bottom: 35px;
+}
+.pb-5 {
+  padding-bottom: 40px;
+}
+.pr-1 {
+  padding-right: 10px;
+}
+.pr-2 {
+  padding-right: 20px;
+}
+.pr-3 {
+  padding-right: 30px;
+}
+.pr-4 {
+  padding-right: 35px;
+}
+.pr-5 {
+  padding-right: 40px;
+}
+.pl-1 {
+  padding-left: 10px;
+}
+.pl-2 {
+  padding-left: 20px;
+}
+.pl-3 {
+  padding-left: 30px;
+}
+.pl-4 {
+  padding-left: 35px;
+}
+.pl-5 {
+  padding-left: 40px;
+}
+
+/* End Padding */
+
+/* Start Flex */
+.d-flex {
+  display: flex;
+  flex-direction: row;
+}
+.d-flex-col {
+  display: flex;
+  flex-direction: column;
+}
+.d-flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.d-flex-sb {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+/* End Flex */
+
+/* Start Grid */
+.d-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 10px;
+}
+.d-grid-center {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.d-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+.d-grid-6 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+}
+
+/* End Grid */
+
+/* Start Border Radius */
+.br-s {
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+.br-m {
+  border-radius: 12px;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+}
+.br-L {
+  border-radius: 16px;
+  -webkit-border-radius: 16px;
+  -moz-border-radius: 16px;
+  -ms-border-radius: 16px;
+  -o-border-radius: 16px;
+}
+.br-xl {
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+}
+
+/* End Border Radius */
+
+/* Start Font Size */
+.fs-s {
+  font-size: 0.75rem;
+}
+.fs-normal {
+  font-size: 1rem;
+}
+.fs-med {
+  font-size: 1.25rem;
+}
+.fs-lrg {
+  font-size: 1.5rem;
+}
+.fs-xlrg {
+  font-size: 2rem;
+}
+.fs-heading {
+  font-size: 2.5rem;
+}
+/* End Font Size */
+
+/* Container */
+
+.container {
+  padding-inline: 15px;
+  margin-inline: auto;
+}
+@media (min-width: 768px) {
+  .container {
+    max-width: 750px !important;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    max-width: 970px !important;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1170px !important;
+  }
+}
+/* Start Container */
